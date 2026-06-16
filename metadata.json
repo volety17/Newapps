@@ -1,0 +1,6 @@
+{
+  "name": "FitForce Pro",
+  "description": "Premium Elite AI Fitness Ecosystem. Experienced personal trainer, nutritionist, accountability coach, and health analyst in your pocket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
